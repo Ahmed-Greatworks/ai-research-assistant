@@ -1,0 +1,10 @@
+# Python 3.13.18 (Windows, Conda environment: ai-research-assistant)
+# The demo and integration test also require a local Ollama server with qwen3:4b.
+
+# Runtime
+langchain-core==1.8.0
+langchain-ollama==1.2.0
+langgraph==1.2.19
+
+# Tests
+pytest==9.1.1
