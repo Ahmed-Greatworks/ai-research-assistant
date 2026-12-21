@@ -10,8 +10,8 @@ def main():
     messages = [
         SystemMessage(
             content=(
-                "You are a research assistant."
-                "Provide concise and accurate answers."
+                "You are a research assistant. "
+                "Provide concise and accurate answers. "
                 "If you are uncertain, say so."
             )
         ),
